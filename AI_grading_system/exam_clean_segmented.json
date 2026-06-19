@@ -1,0 +1,36 @@
+{
+  "student_info": {
+    "name": "Zaeeem Syed",
+    "roll_number": "22FA-066-CS"
+  },
+  "total_pages": 1,
+  "pages": {
+    "page_1": {
+      "page_number": 1,
+      "questions": {
+        "1": {
+          "question_number": "1",
+          "content": {
+            "text": "OOP is a programming paradigm organizing code around \"objects\" instead of functions. Principles :- 1. Abstraction 2. Encapsulation 3. Inheritance 4. Polymorphism"
+          }
+        },
+        "2": {
+          "question_number": "2",
+          "content": {
+            "text": "Inheritance is a core concept that allows a new class to inherit properties and method of a from an existing class. Types of Inheritance:- 1. Single Inheritance 2. Multiple Inheritance 3. Multilevel Inheritance 4. Hierarchical Inheritance"
+          }
+        }
+      }
+    }
+  },
+  "answers": [
+    {
+      "question_no": "1",
+      "raw_text": "OOP is a programming paradigm organizing code around \"objects\" instead of functions. Principles :- 1. Abstraction 2. Encapsulation 3. Inheritance 4. Polymorphism"
+    },
+    {
+      "question_no": "2",
+      "raw_text": "Inheritance is a core concept that allows a new class to inherit properties and method of a from an existing class. Types of Inheritance:- 1. Single Inheritance 2. Multiple Inheritance 3. Multilevel Inheritance 4. Hierarchical Inheritance"
+    }
+  ]
+}
